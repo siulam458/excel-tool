@@ -8,9 +8,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install openpyxl xlrd pyinstaller
-      - run: pyinstaller -F -w main.py
+      - run: pip install openpyxl xlrd msoffcrypto-tool pyinstaller
+      - run: pyinstaller -F -w -n "EXCEL提取工具" main.py
       - uses: actions/upload-artifact@v4
         with:
-          name: 多簿提取到一表
-          path: dist/main.exe
+          name: EXCEL提取工具
+          path: dist/EXCEL提取工具.exe
