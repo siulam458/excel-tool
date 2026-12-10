@@ -197,8 +197,8 @@ class ExcelMergerApp:
 
         self.rules_text = tk.Text(frame_a, height=5, width=68, font=("Consolas", 10))
         self.rules_text.pack(padx=10, pady=5)
-        self.rules_text.insert("1.0", "一月!A5\n二月!C6\n")
-        tk.Label(frame_a, text="示例：一月!A5  或  二月!C6  或  预算表!P24:Y25 （支持英文感叹号 ! 或中文感叹号 ！）", fg="gray").pack(anchor="w", padx=10, pady=2)
+        self.rules_text.insert("1.0", "一月!A1\n二月!B1\n")
+        tk.Label(frame_a, text="示例：一月!A1  或  二月!B1  或  一月!A1:B2 （支持英文感叹号 ! 或中文感叹号 ！）", fg="gray").pack(anchor="w", padx=10, pady=2)
 
         # --- 方式B设置区 ---
         frame_b = tk.LabelFrame(self.root, text="【方式B配置】统一工作表与区域筛选", font=("微软雅黑", 9, "bold"))
